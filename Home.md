@@ -1,4 +1,4 @@
-#Team-CompEdu Communication Outlines
+# Team-CompEdu Communication Outlines
 
 # Meeting Schedule:
 **Weekly**: Friday 2:15-3PM  
